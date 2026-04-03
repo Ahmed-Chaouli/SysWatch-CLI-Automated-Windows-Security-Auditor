@@ -1,0 +1,3 @@
+.\SysWatch-CLI.ps1 -DaysToCheck 7 -OutputFormat JSON -ExportPath "C:\Audit\report"
+
+.\SysWatch-CLI.ps1 -DaysToCheck 1 -CheckAnomalies
